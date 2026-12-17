@@ -1,0 +1,14 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Su puntaje en la ronda 1 fue de {{ player.s1 }} sumas</h2>
+<p>En este paso <b>no</b> habrá una nueva ronda de sumas. Elija cómo prefiere que se pague ese mismo puntaje si se sortea esta decisión.</p>
+<ul>
+  <li><b>Pago por pieza:</b> recibe $0,50 por cada suma correcta.</li>
+  <li><b>Torneo:</b> su puntaje se compara con el de {{ rival }}. Si su puntaje es mayor, recibe $1 por cada suma correcta; si no, no recibe pago por esta decisión. Si empatan, la computadora decide al azar.</li>
+</ul>
+{{ formfields }}
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}

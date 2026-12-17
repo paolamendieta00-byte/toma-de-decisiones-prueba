@@ -1,0 +1,21 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Elija una lotería</h2>
+<p>Cada lotería tiene dos resultados con la misma probabilidad. Al final se lanzará una moneda virtual y recibirá el resultado de la lotería que elija. <b>Esta elección siempre se paga</b>, además de la decisión sorteada.</p>
+<table class="lot" style="max-width:520px">
+  <thead><tr><th></th><th>Lotería</th><th class="n">Si sale cara</th><th class="n">Si sale sello</th></tr></thead>
+  <tbody>
+  {{ for f in filas }}
+    <tr onclick="this.querySelector('input').checked=true" style="cursor:pointer">
+      <td style="width:40px"><input type="radio" name="loteria" value="{{ f.n }}" id="lot{{ f.n }}" required aria-label="Lotería {{ f.n }}"></td>
+      <td><label for="lot{{ f.n }}" style="cursor:pointer;margin:0">{{ f.n }}</label></td>
+      <td class="n">{{ f.cara }}</td><td class="n">{{ f.sello }}</td>
+    </tr>
+  {{ endfor }}
+  </tbody>
+</table>
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}

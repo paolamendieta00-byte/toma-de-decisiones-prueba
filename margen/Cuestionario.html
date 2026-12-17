@@ -1,0 +1,14 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Cuestionario final</h2>
+{{ formfield 'edad' }}
+{{ formfield 'carrera' }}
+{{ formfield 'semestre' }}
+<hr>
+{{ formfield 'margen_recordado' }}
+{{ formfield 'margen_recordado_num' }}
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}

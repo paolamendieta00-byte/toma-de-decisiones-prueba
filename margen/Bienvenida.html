@@ -1,0 +1,10 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Bienvenida</h2>
+<p>Gracias por participar en este estudio. Antes de empezar, confirme que firmó el consentimiento informado e indique su sexo. Esta información se usa solo con fines estadísticos y no se mostrará a ninguna otra persona.</p>
+{{ formfields }}
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}

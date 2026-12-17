@@ -1,0 +1,10 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Ronda 3: elija cómo se le pagará</h2>
+<p>En la ronda 3 resolverá sumas durante el mismo tiempo que en las rondas anteriores. Antes de empezar, elija la forma de pago para esta ronda.</p>
+{{ formfields }}
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}

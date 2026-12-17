@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="{{ static 'global/margen.css' }}">
+<div class="mbar"><span>{{ cub }}</span><span>Conectado</span><span>{{ etapa }}</span></div>
+<script>
+  // Muestra dentro de la tarjeta los mensajes de error de oTree.
+  document.addEventListener('DOMContentLoaded', () => {
+    const e = document.querySelector('.otree-form-errors');
+    const slot = document.getElementById('err');
+    if (e && slot) { slot.textContent = e.textContent.trim(); }
+  });
+</script>

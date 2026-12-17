@@ -1,0 +1,25 @@
+<h4>Asignación por bloques</h4>
+{{ if bloques }}
+<table class="table table-sm" style="max-width:520px">
+  <tr><th>Bloque (sexo | resultado)</th><th>T0</th><th>T1</th></tr>
+  {{ for b in bloques }}<tr><td>{{ b.bloque }}</td><td>{{ b.t0 }}</td><td>{{ b.t1 }}</td></tr>{{ endfor }}
+</table>
+{{ else }}
+<p>La condición se asigna cuando todos terminan el torneo.</p>
+{{ endif }}
+
+<h4>Participantes ({{ n }})</h4>
+<table class="table table-sm">
+  <tr><th>Cubículo</th><th>Sexo</th><th>R1</th><th>Torneo</th><th>Rival</th><th>Margen</th><th>Resultado</th><th>Cond.</th><th>Ronda 3</th><th>Pago total</th></tr>
+  {{ for f in filas }}
+  <tr><td>{{ f.id }}</td><td>{{ f.sexo }}</td><td>{{ f.s1 }}</td><td>{{ f.s2 }}</td><td>{{ f.rival }}</td><td>{{ f.margen }}</td><td>{{ f.tipo }}</td><td>{{ f.t }}</td><td>{{ f.r3 }}</td><td>{{ f.total }}</td></tr>
+  {{ endfor }}
+</table>
+<p><b>Total a entregar en efectivo (incluye la asistencia):</b> {{ total_pagos }}</p>
+
+<h4>Datos del piloto</h4>
+{{ if modo_piloto }}
+<p>Esta es una sesión piloto: los rivales se sortean entre los participantes de la misma sesión.</p>
+{{ else }}
+<p>{{ n_piloto }} personas en <code>margen/piloto.csv</code>. Ventana base ± {{ ventana }}. Puntajes de ronda 1 con menos de 5 rivales posibles (la ventana se amplía para ellos): {{ pocos }}.</p>
+{{ endif }}

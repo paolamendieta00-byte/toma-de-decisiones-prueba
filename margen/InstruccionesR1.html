@@ -1,0 +1,12 @@
+{{ block content }}
+{{ include 'margen/Comun.html' }}
+<div class="mon"><div class="scr in">
+<h2>Ronda 1: pago por pieza</h2>
+<p>Durante la ronda resolverá todas las sumas que pueda. Escriba el resultado y presione <b>Enter</b>; aparecerá una nueva suma de inmediato.</p>
+<p>Si se sortea esta ronda para el pago, recibirá <b>$0,50 por cada suma correcta</b>. Las respuestas incorrectas no restan.</p>
+<p>Responda la siguiente pregunta para comprobar que entendió las reglas.</p>
+{{ formfields }}
+<p class="err" id="err"></p>
+<div class="go">{{ next_button }}</div>
+</div></div>
+{{ endblock }}
